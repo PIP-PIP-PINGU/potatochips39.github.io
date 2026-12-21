@@ -1,8 +1,0 @@
-{
-  "name": "ホーム",
-  "short_name": "ホーム",
-  "start_url": "./index.html",
-  "display": "standalone",
-  "background_color": "#fafafa",
-  "theme_color": "#fafafa"
-}
