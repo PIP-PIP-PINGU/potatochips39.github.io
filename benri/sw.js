@@ -8,7 +8,10 @@ const ASSETS = [
   './nandaro/index.html',
   './nandaro/script.js',
   './count/',
-  './count/index.html'
+  './count/index.html',
+  './karaoke/',
+  './karaoke/index.html',
+  './karaoke/script.js'
 ];
 
 self.addEventListener('install', (event) => {
