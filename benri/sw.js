@@ -3,15 +3,18 @@ const ASSETS = [
   './',
   './index.html',
   './common.css',
+  './script.js',
   './manifest.json',
-  './nandaro/',
-  './nandaro/index.html',
-  './nandaro/script.js',
-  './count/',
-  './count/index.html',
+  './favicon.svg',
+  './icon.jpg',
+  './memo/',
+  './memo/index.html',
+  './todo/',
+  './todo/index.html',
   './karaoke/',
   './karaoke/index.html',
-  './karaoke/script.js'
+  './count/',
+  './count/index.html'
 ];
 
 self.addEventListener('install', (event) => {

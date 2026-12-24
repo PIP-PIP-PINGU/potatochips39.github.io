@@ -74,3 +74,7 @@ body { font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", sans-ser
 .modal-title { font-size: 0.95rem; font-weight: 600; color: var(--text); }
 .modal-desc { font-size: 0.85rem; color: var(--muted); word-break: break-word; }
 .modal-actions { display: flex; justify-content: flex-end; gap: 8px; }
+
+.drag-handle { color: var(--muted); cursor: grab; display: inline-flex; align-items: center; padding-right: 4px; touch-action: none; flex-shrink: 0; }
+.memo-item.dragging { opacity: 0.45; background: var(--icon-bg); }
+.memo-sub { font-size: 0.85rem; color: var(--muted); white-space: pre-wrap; word-break: break-word; }

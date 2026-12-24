@@ -7,10 +7,10 @@
   <link rel="stylesheet" href="../common.css">
   <link rel="manifest" href="../manifest.json">
   <link rel="icon" href="../favicon.svg?v=2" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="../icon.png">
+  <link rel="apple-touch-icon" href="../icon.jpg">
   <meta name="theme-color" content="#fafafa">
 </head>
-<body>
+<body data-storage="karaoke" data-search="lyrics" data-text-key="title" data-note-key="note">
 
   <header class="header">
     <div class="header-inner">
@@ -21,7 +21,6 @@
         </button>
       </div>
     </div>
-
     <div id="search-bar" class="search-bar hidden">
       <div class="search-inner">
         <input type="text" id="search-input" placeholder="曲名・歌手・キー設定を検索..." autocomplete="off">
@@ -33,19 +32,19 @@
   </header>
 
   <main class="container">
-    <form id="song-form" class="input-card">
-      <input type="text" id="song-input" placeholder="曲名 / 歌手を追加..." autocomplete="off" required>
+    <form id="memo-form" class="input-card">
+      <input type="text" id="memo-input" placeholder="曲名 / 歌手を追加..." autocomplete="off" required>
       <button type="submit" class="btn-add" aria-label="追加">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
       </button>
     </form>
 
     <div id="tab-bar" class="tab-bar">
-      <button class="tab-btn active" data-tab="ready">持ち曲 <span id="count-ready" class="badge">0</span></button>
-      <button class="tab-btn" data-tab="practice">練習中 <span id="count-practice" class="badge">0</span></button>
+      <button class="tab-btn active" data-tab="pending">練習中 <span id="count-pending" class="badge">0</span></button>
+      <button class="tab-btn" data-tab="solved">持ち曲 <span id="count-solved" class="badge">0</span></button>
     </div>
 
-    <ul id="song-list" class="memo-list"></ul>
+    <ul id="memo-list" class="memo-list"></ul>
     <p id="empty-msg" class="empty-msg hidden"></p>
   </main>
 
@@ -62,6 +61,6 @@
     </div>
   </div>
 
-  <script src="./script.js"></script>
+  <script src="../script.js"></script>
 </body>
 </html>

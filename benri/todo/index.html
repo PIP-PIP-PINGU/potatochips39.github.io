@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>予定・宿題</title>
+  <link rel="stylesheet" href="../common.css">
+  <link rel="manifest" href="../manifest.json">
+  <link rel="icon" href="../favicon.svg?v=2" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../icon.jpg">
+  <meta name="theme-color" content="#fafafa">
+</head>
+<body data-storage="todo" data-search="false">
+
+  <header class="header">
+    <div class="header-inner">
+      <h1><a href="../" class="title-link">予定・宿題</a></h1>
+      <div class="header-actions">
+        <button id="toggle-search-btn" class="icon-btn" aria-label="検索">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+        </button>
+      </div>
+    </div>
+    <div id="search-bar" class="search-bar hidden">
+      <div class="search-inner">
+        <input type="text" id="search-input" placeholder="予定・宿題を検索..." autocomplete="off">
+        <button id="clear-search-btn" class="icon-btn" aria-label="検索を閉じる">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <form id="memo-form" class="input-card">
+      <input type="text" id="memo-input" placeholder="予定や宿題を追加..." autocomplete="off" required>
+      <button type="submit" class="btn-add" aria-label="追加">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+      </button>
+    </form>
+
+    <div id="tab-bar" class="tab-bar">
+      <button class="tab-btn active" data-tab="pending">未完了 <span id="count-pending" class="badge">0</span></button>
+      <button class="tab-btn" data-tab="solved">完了 <span id="count-solved" class="badge">0</span></button>
+    </div>
+
+    <ul id="memo-list" class="memo-list"></ul>
+    <p id="empty-msg" class="empty-msg hidden"></p>
+  </main>
+
+  <div id="delete-modal" class="modal-overlay hidden">
+    <div class="modal-box">
+      <div>
+        <div class="modal-title">この予定を削除しますか？</div>
+        <div id="delete-target-text" class="modal-desc"></div>
+      </div>
+      <div class="modal-actions">
+        <button id="cancel-delete-btn" type="button" class="btn-text">キャンセル</button>
+        <button id="confirm-delete-btn" type="button" class="btn-text primary">削除する</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="../script.js"></script>
+</body>
+</html>
